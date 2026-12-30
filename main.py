@@ -1,3 +1,4 @@
+# NOVA CLICK desktop app — source for Windows x64 standalone build.
 import os
 import sys
 import time
